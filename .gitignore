@@ -1,0 +1,15 @@
+# Python virtual environment
+venv/
+
+# Python byte-code cache
+__pycache__/
+*.pyc
+
+# Exclude the comments folder
+app_with_comments/
+
+# Large model files (optional: if you don't want to upload weights)
+my_parsbert_model/*.safetensors
+
+# OS generated files
+.DS_Store
