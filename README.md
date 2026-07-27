@@ -1,4 +1,4 @@
-# Snappfood Review Intelligence (MaaS) 🍔🚀
+# Snappfood Review Intelligence (MaaS) 
 
 An NLP system for analyzing **Snappfood restaurant reviews** and extracting actionable insights using **ParsBERT**.  
 The project follows a **Model‑as‑a‑Service (MaaS)** architecture where the trained NLP model is exposed through an API and consumed by a visualization dashboard.
